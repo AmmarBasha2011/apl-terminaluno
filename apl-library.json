@@ -1,0 +1,20 @@
+{
+  "name": "terminaluno",
+  "package": "terminalUno",
+  "version": "1.0.0",
+  "title": "مكتبة terminaluno — مكتبة terminalUno للغة APL للغة APL",
+  "description": "مكتبة terminalUno للغة APL. كلمات عربية للغة APL تلف حزمة terminalUno.",
+  "entry": "terminaluno_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "terminalUno"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "terminaluno"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-terminaluno"
+}
