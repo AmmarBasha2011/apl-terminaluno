@@ -3,7 +3,7 @@
  "package": "terminalUno",
  "version": "1.0.0",
  "title": "مكتبة terminaluno للغة APL",
- "description": "مكتبة terminalUno للغة APL. كلمات عربية للغة APL تلف حزمة terminalUno.",
+ "description": "لعبة أونو في الطرفية بأسماء عربية: الأوراق واللاعبون.",
  "entry": "terminaluno_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
